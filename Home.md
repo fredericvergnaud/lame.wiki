@@ -56,18 +56,43 @@ A default L@ME sequence takes place in the following chronological order:
 
 ### Create a new project
 
-Do _Project/New_ to create a new folder/project that you have previously named. A window for adding a list then opens automatically
+Do `Project/New` to create a new folder/project that you have previously named. A window for adding a list then opens automatically
 
-![Create a project](http://www.csi.mines-paristech.fr/lame/seq1-1_en.jpg "To create a new project, do 'Project/New'.")
-![Create a project](http://www.csi.mines-paristech.fr/lame/seq1-2_en.jpg "A 'New project' window opens : enter the project name then click on 'Save'.")
+To create a new project, do `Project/New` :
 
-Add a new list to the project
+![Create a project](http://www.csi.mines-paristech.fr/lame/seq1-1_en.jpg)
 
-Make Project / Add a list to give a name to a new list. A window for adding messages and then analyzing them will then open automatically.
+A `New project` window opens : enter the project name then click on `Save`:
 
-Adding messages to an existing list
+![Create a project](http://www.csi.mines-paristech.fr/lame/seq1-2_en.jpg)
+
+### Add a new list to the project
+
+Do `Project / Add a list` to give a name to a new list. A window for adding messages and then analyzing them will then open automatically.
+
+To add a new list, do `Project/Add a list`:
+
+![Add a list](http://www.csi.mines-paristech.fr/lame/seq2-0_en.jpg)
+
+A `Add a list` window opens : enter the list name then click on `OK`:
+
+![Add a list](http://www.csi.mines-paristech.fr/lame/seq2-1_en.jpg "")
+
+### Adding messages to an existing list
 
 Go to the list to which you want to add messages, then click List / Add messages to add messages to this list. An analysis window then opens automatically.
+
+To add messages to a list, select a list then do `List/Add messages`:
+
+![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-0_en.jpg)
+
+A `Add messages` window opens : select messages type you want to add then click on `OK`
+
+![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-1_en.jpg)
+
+![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-2_en.jpg "In the case of messages from a Mailbox located on your computer, select the directory containing the messages then click on 'Open'")
+![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-4_en.jpg "In the case of messages from an online bulletin board, check and fill in the required fields, then enter the bulletin board adress containing the messages. Then click on 'OK'")
+![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-5_en.jpg "Here is the result after adding new messages")
 
 Analyze an existing list
 
