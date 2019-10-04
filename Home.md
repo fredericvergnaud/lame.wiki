@@ -88,7 +88,7 @@ To add messages to a list, select a list then do `List/Add messages`:
 
 A `Add messages` window opens : select messages type you want to add then click on `OK`
 
-![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-1_en.jpg)
+![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-1_en.png)
 
 ![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-2_en.jpg "In the case of messages from a Mailbox located on your computer, select the directory containing the messages then click on 'Open'")
 ![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-4_en.jpg "In the case of messages from an online bulletin board, check and fill in the required fields, then enter the bulletin board adress containing the messages. Then click on 'OK'")
