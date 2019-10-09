@@ -126,7 +126,7 @@ The result of the analysis of the list is displayed in the tab `Dashboard`:
 ![Analyze an existing list](http://www.csi.mines-paristech.fr/lame/seq4-2_en.jpg)
 ![Analyze an existing list](http://www.csi.mines-paristech.fr/lame/seq4-3_en.jpg)
 
-*** Other functions
+### Other functions
 
 Actions on messages
 
@@ -145,12 +145,13 @@ Actions on messages
 
 Actions on the lists
 
-    Change the name of a list: double-click on the list to be modified in the list browser at the top middle of the list.
-    Splitting list(s): Select a list, then from the menu do "List/Scinder" and select the parameter "Date" or "Speaker". In the first case, L@ME will create as many lists as there are days/months/years ago in the list tracking. In the second case, a new list will be created containing the messages of the selected speaker
-    Delete, Merge list(s): from the menu "Project/Delete lists" and "Project/Merge lists".
-    Criteriated export of messages in CSV format: click on the green "Excel" icon under the menu bar.
+* Change the name of a list: double-click on the list to be modified in the list browser at the top middle of the list.
+* Split list(s): Select a list, then from the menu do `List/Split` and select the parameter `Date` or `Speaker`. In the first case, L@ME will create as many lists as there are days/months/years ago in the list tracking. In the second case, a new list will be created containing the messages of the selected speaker
+* Delete, Merge list(s): from the menu `Project/Remove lists` and `Project/Merge lists`.
+* Criteriated export of messages in CSV format: click on the green `Excel` icon under the menu bar.
 
 Other actions
 
-    Get information about a conversation or speaker: in the'List structure' tab, double-click on a conversation or speaker.
-    Message tables, speaker tables, conversation tables: in the'List structure' tab, click on one of the buttons on the right to display the table of messages, speakers or conversations in the list. These tables are sortable, filterable, and can be updated in real time. The columns
+* Get information about a conversation or speaker: in the `List structure` tab, double-click on a conversation or speaker.
+* Get Message table, speaker table or conversation tables: in the `List structure` tab, click on one of the buttons on the right to display the table of messages, speakers or conversations in the list. These tables are sortable, filterable, and can be updated in real time. The columns are filled completely and colored after analyzing the list. For the speakers, red means prominance. For discussions, purple means collective subjects. These are the same colors that were found on the statistics dashboard.
+* Get the graph of the relationship between speakers according to discussions (This function is under development): do `List/Mapping`. The resulting graph is drawn using the Fruchterman-Reingold 'Force-directed ' algorithm. You can choose to display labels of vertices and arcs frequencies by checking the suitable boxes. Finally, the Girvan-Newman 'Edge-betweenness' clustering algorithm allows more detailed analysis of the structure of the graph but does not fully satisfy me, especially because of his disability (slowly) working on large graphs.
