@@ -76,7 +76,7 @@ To add a new list, do `Project/Add a list`:
 
 A `Add a list` window opens : enter the list name then click on `OK`:
 
-![Add a list](http://www.csi.mines-paristech.fr/lame/seq2-1_en.jpg "")
+![Add a list](http://www.csi.mines-paristech.fr/lame/seq2-1_en.jpg)
 
 ### Adding messages to an existing list
 
@@ -90,13 +90,29 @@ A `Add messages` window opens : select messages type you want to add then click 
 
 ![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-1_en.png)
 
-![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-2_en.jpg "In the case of messages from a Mailbox located on your computer, select the directory containing the messages then click on 'Open'")
-![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-4_en.jpg "In the case of messages from an online bulletin board, check and fill in the required fields, then enter the bulletin board adress containing the messages. Then click on 'OK'")
-![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-5_en.jpg "Here is the result after adding new messages")
+In the case of messages from a Mailbox located on your computer, select the directory containing the messages then click on `Open`:
 
-Analyze an existing list
+![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-2_en.jpg)
+
+In the case of messages from an online bulletin board, check and fill in the required fields, then enter the bulletin board adress containing the messages. Then click on `OK`:
+
+![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-4_en.jpg)
+
+In the case of messages from an Extractify scrapping, select the file containing the json data then click on `Open`:
+
+![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-4-2_en.jpg)
+
+Here is the result after adding new messages :
+
+![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-5_en.jpg)
+
+### Analyze an existing list
 
 Position yourself on the list you want to analyze, then press List/Analyze to launch the analysis settings window.
+
+To obtain the statistics dashboard, do `List/Analysis`:
+
+
 
 Other functions
 
