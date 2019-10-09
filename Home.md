@@ -126,22 +126,22 @@ The result of the analysis of the list is displayed in the tab `Dashboard`:
 ![Analyze an existing list](http://www.csi.mines-paristech.fr/lame/seq4-2_en.jpg)
 ![Analyze an existing list](http://www.csi.mines-paristech.fr/lame/seq4-3_en.jpg)
 
-Other functions
+*** Other functions
 
 Actions on messages
 
-    Group messages (useful for emails, inoperative for forum messages because the function is subject-based): from the menu "List/Regroup messages".
-        * The'days setting' determines the maximum number of days below which messages with the same subject will be placed in the same conversation.
-        * The'message parameter' determines the maximum number of messages below which messages with the same subject will be placed in the same conversation.
-        * The'Levenshtein Distance' determines the number of different characters between two subjects below which they will be placed in the same conversation. This parameter is in addition to the previous ones and cannot be used alone. 
-    Delete messages / create a list from a selection of messages: on the'List structure' tab, click on'Message table' at the top right. Select messages and then click on the'Select' button at the bottom left of the table.
-    Cleaning (useful for emails, inoperative for forum messages because the function is based on Yahoo! discussion list identifiers) automatic / manual / or by speaker correspondence file: from the menu "Messages/Clean/Check/Cocuteurs".
-        * The automatic cleaning function automatically calculates the name matches to be performed based on identifiers that are specific to Yahoo! mailing lists: GroupPost, Profile and emails.
-        * The manual cleaning function allows you to classify speakers according to their Yahoo! list identifiers by clicking on the table headers. Then double-click on a name in the'New name' column. You can then give a new name to the selected speaker and apply this change to that single speaker, or to all speakers who have the same GroupPost, Profile or email based on the previously sorted column.
-        * The cleaning function by mapping table allows you to apply a file of name mappings to the speakers in the list. It is sufficient to first create an Excel file of two columns, with in the first column the old name, and in the second column the new name. Then export the Excel file in CSV format and import it into L@ME. 
-    Automatic / manual cleaning of topics: from the menu "Messages/Clean/Subjects
-        * Automatic subject cleaning identifies the hooks in the subjects.
-        * Manual topic cleaning allows you to delete any words in the topics of the messages in the list. 
+* Group messages (useful for emails, inoperative for forum messages because the function is subject-based): from the menu `List/Regroup messages`.
+  * The `parameter in days` determines the maximum number of days below which messages with the same subject will be placed in the same conversation.
+  * The `parameter in messages` determines the maximum number of messages below which messages with the same subject will be placed in the same conversation.
+  * The `Levenshtein Distance` determines the number of different characters between two subjects below which they will be placed in the same conversation. This parameter is in addition to the previous ones and cannot be used alone. 
+* Remove messages / create a list from a selection of messages: on the `List structure` tab, click on `Message table` at the top right. Select messages and then click on the `Select` button at the bottom left of the table.
+* Cleaning (useful for emails, inoperative for forum messages because the function is based on Yahoo! discussion list identifiers) automatic / manual / or by speaker correspondence file: from the menu `Messages/Clean/Speakers`.
+  * The automatic cleaning function automatically calculates the name matches to be performed based on identifiers that are specific to Yahoo! mailing lists: GroupPost, Profile and emails.
+  * The manual cleaning function allows you to classify speakers according to their Yahoo! list identifiers by clicking on the table headers. Then double-click on a name in the `New name` column. You can then give a new name to the selected speaker and apply this change to that single speaker, or to all speakers who have the same GroupPost, Profile or email based on the previously sorted column.
+  * The cleaning function by mapping table allows you to apply a file of name mappings to the speakers in the list. It is sufficient to first create an Excel file of two columns, with in the first column the old name, and in the second column the new name. Then export the Excel file in CSV format and import it into L@ME. 
+* Automatic / manual cleaning of topics: from the menu "Messages/Clean/Subjects
+  * Automatic subject cleaning identifies the hooks in the subjects.
+  * Manual topic cleaning allows you to delete any words in the topics of the messages in the list. 
 
 Actions on the lists
 
