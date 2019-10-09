@@ -100,7 +100,7 @@ In the case of messages from an online bulletin board, check and fill in the req
 
 In the case of messages from an Extractify scrapping, select the file containing the json data then click on `Open`:
 
-![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-4-2_en.jpg)
+![Adding messages to an existing list](http://www.csi.mines-paristech.fr/lame/seq3-4-2_en.png)
 
 Here is the result after adding new messages :
 
@@ -112,7 +112,19 @@ Position yourself on the list you want to analyze, then press List/Analyze to la
 
 To obtain the statistics dashboard, do `List/Analysis`:
 
+![Analyze an existing list](http://www.csi.mines-paristech.fr/lame/seq4-0_en.jpg)
 
+A `List statistical calculation` window opens :
+* The `multiplier coefficient of prominent speakers selection` multiplies the average of the individual intensities (number of messages ÷ absolute value of the duration of participation in months) to set the selection threshold for prominent speakers.
+* The `multiplier coefficient of collective subjects selection` multiplies the average number of messages per discussion to set the selection threshold for collective subjects.
+* If you check `Include the number of differents speakers per discussion in the calculation of collective subjects`, the same coefficient is applied to the average number of speakers per discussion to set the selection threshold for collective subjects.
+
+![Analyze an existing list](http://www.csi.mines-paristech.fr/lame/seq4-1_en.jpg)
+
+The result of the analysis of the list is displayed in the tab `Dashboard`:
+
+![Analyze an existing list](http://www.csi.mines-paristech.fr/lame/seq4-2_en.jpg)
+![Analyze an existing list](http://www.csi.mines-paristech.fr/lame/seq4-3_en.jpg)
 
 Other functions
 
