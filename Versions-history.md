@@ -1,6 +1,6 @@
 # 10-2019 | Version 1.1.4
 
-* Add the possibility to interact with [Extractify](https://github.com/fredericvergnaud/extractify), a new Chrome plugin to scrape structured data on the web.
+* Add the possibility to interact with [Extractify](https://github.com/fredericvergnaud/extractify), a free extension for Chrome, developed in JavaScript, whose purpose is to scrap structured data on the web. It is particularly designed for collecting comments or online conversations such as forums.
 * Improved code
 * A huge amount of bugs fixed
 
